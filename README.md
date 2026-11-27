@@ -20,6 +20,7 @@ Atualmente estou focado em desenvolver minhas habilidades nas seguintes áreas:
 - **GNU/Linux**
 - **Photoshop**
 - **Lógica de programação**
+- **java, javaScript, html e css**
 
 
 ## Objetivo
